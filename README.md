@@ -22,9 +22,3 @@ This repository contains an independent exploratory data analysis (EDA) investig
 5. Which countries still had life expectancy below 55 years in 2024? (Figure 6)
 6. How did life expectancy evolve for six selected countries on different continents? (Figure 7)
 7. Is there a relationship between a country's life expectancy in 1990 and its 2024 value? (Figure 8)
-
-### 4. How to Reproduce
-1. Clone this repository:
-   ```bash
-   git clone <your-repo-url>
-   cd project-2-eda-visual-story
